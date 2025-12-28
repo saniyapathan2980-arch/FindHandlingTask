@@ -1,0 +1,10 @@
+Java is a programming language
+It is platform independent
+Java supports OOP concepts
+File handling is important
+BufferedReader reads text
+FileReader reads character stream
+Java is used in backend
+Java is secure
+Java is fast
+Learning Java is fun
